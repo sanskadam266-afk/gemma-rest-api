@@ -1,22 +1,39 @@
 # Gemma REST API
 
-A production-ready FastAPI REST API for Google's Gemma LLM.
+A REST API built with FastAPI that provides access to the Gemma language model through simple HTTP endpoints. The project is containerized using Docker and deployed on Railway.
 
-## Features
+## Project Goal
 
+The main goal of this project is to create a simple and secure REST API that allows applications or users to send prompts to the Gemma model and receive AI-generated responses.
+
+## Technologies Used
+
+- Python
 - FastAPI
-- Google Gemma integration
-- API-key authentication
-- Request validation
-- Rate limiting
-- Request IDs
-- Logging
-- Health check
-- Docker support
-- Railway deployment
-- Swagger documentation
+- Gemma LLM
+- Pydantic
+- Uvicorn
+- Docker
+- Git & GitHub
+- Railway
+- Postman
 
-## Run locally
+## Architecture
 
-```bash
-python -m uvicorn main:app --reload
+```text
+Client / Postman
+       |
+       v
+Railway Public URL
+       |
+       v
+FastAPI REST API
+       |
+       v
+API Key Authentication
+       |
+       v
+Gemma LLM
+       |
+       v
+Generated Response
